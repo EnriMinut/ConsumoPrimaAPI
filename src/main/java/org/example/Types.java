@@ -5,4 +5,5 @@ public record Types(int slot, Type type) {
     public String toString() {
         return type.toString();
     }
+
 }

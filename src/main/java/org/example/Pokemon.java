@@ -8,4 +8,5 @@ public record Pokemon(int id, String name, List<Types> types) {
     public String toString() {
         return id + " " + name + " " + types.toString();
     }
+
 }

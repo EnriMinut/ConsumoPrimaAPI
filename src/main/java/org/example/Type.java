@@ -5,4 +5,5 @@ public record Type(String name) {
     public String toString() {
         return name;
     }
+
 }
